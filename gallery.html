@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery</title>
+  <link rel="stylesheet" href="njc.css" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+    }
+
+    /* HEADER */
+    .top-bar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: white;
+      color: black;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      z-index: 999;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .top-bar .left {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .top-bar .right {
+      display: flex;
+      gap: 10px;
+    }
+
+    .top-bar .btn {
+      padding: 6px 12px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 14px;
+      color: white;
+      display: flex;
+      align-items: center;
+    }
+
+    .whatsapp-btn {
+      background-color: #25D366;
+    }
+
+    .book-btn {
+      background-color: #000;
+    }
+
+    .menu-btn {
+      background-color:black ;
+      font-size: 20px;
+      padding: 6px 10px;
+    }
+
+    /* SLIDESHOW */
+    .slideshow-container {
+      margin-top: 60px;
+      max-width: 100%;
+      position: relative;
+      height: 400px;
+      overflow: hidden;
+    }
+
+    .slide {
+      display: none;
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+
+    .active-slide {
+      display: block;
+      animation: fade 1s ease-in-out;
+    }
+
+    @keyframes fade {
+      from {opacity: 0.6}
+      to {opacity: 1}
+    }
+
+    /* GALLERY SECTION */
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 0 4px;
+      margin-top: 20px;
+    }
+
+    .column {
+      flex: 25%;
+      padding: 0 4px;
+    }
+
+    .column img {
+      margin-top: 8px;
+      vertical-align: middle;
+      width: 100%;
+      border-radius: 8px;
+      border: 2px solid #333;
+    }
+
+    nav.hidden {
+      display: none;
+    }
+
+    nav.show {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      top: 60px;
+      right: 20px;
+      background-color: #222;
+      padding: 10px;
+      border-radius: 8px;
+      z-index: 1000;
+    }
+
+    nav.show a {
+      color: white;
+      text-decoration: none;
+      margin: 5px 0;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+
+    nav.show a:hover {
+      background: #444;
+    }
+    .header {
+  text-align: center;
+  padding: 32px;
+}
+  </style>
+</head>
+<body>
+
+  <!-- Fixed Header -->
+  <div class="vijay-header">
+    <div class="vijay-name">Joseph Vijay Chandrasekhar</div>
+    <div class="vijay-buttons">
+      <a href="https://wa.me/+9186066320668" class="vijay-whatsapp-button" target="_blank">WhatsApp</a>
+      <a href="contact.html" class="vijay-whatsapp-button vijay-book-button">Book Now</a>
+      <button class="vijay-menu-button" onclick="toggleMenu()">☰</button>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <div class="vijay-sidebar" id="vijaySidebar">
+     <a href="Vj portfolio.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="gallery.html">GALLERY</a>
+    <a href="blog.html">BLOG</a>
+    <a href="contact.html">CONTACT</a>
+  </div>
+
+  <!-- Slideshow -->
+  <div class="slideshow-container">
+    <img class="slide active-slide" src="v19p.png" />
+    <img class="slide" src="vf3.png" />
+    <img class="slide" src="vf.jpg" />
+  </div>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <div class="header">
+  <h1>Gallery</h1>
+</div>
+<br>
+<br>
+  <!-- Photo Grid -->
+ <div class="row"> 
+  <div class="column">
+    <img src="v17.jpg">
+    <img src="v18.jpg">
+      <img src="vs1.png">
+    <img src="v2.jpg">
+    <img src="v3.jpg">
+    <img src="v4.jpg">
+    <img src="v5.jpg">
+    <img src="v28.png">
+     <img src="v29.png">
+    <img src="v30.png">
+   <img src="v36.png">
+  </div>
+  <div class="column">
+    <img src="v9.png">
+    <img src="v8.png">
+    <img src="v10.png">
+    <img src="v11.png">
+    <img src="v12.png">
+    <img src="v13.png">
+    <img src="v37.png">
+    <img src="v32.png">
+    <img src="v38.png">
+    
+  </div>  
+  <div class="column">
+    <img src="v14.png">
+    <img src="v15.png">
+    <img src="v16.png">
+    <img src="v1.png">
+    <img src="v20.jpg">
+    <img src="v6.jpg">
+    <img src="v7.png">
+    <img src="v31.png">
+    <img src="v33.png">
+    <img src="vs.png">
+    <img src="vae.png">
+  </div>
+  <div class="column">
+    <img src="v21.png">
+    <img src="v22.png">
+    <img src="v23.png">
+    <img src="v24.png">
+    <img src="v25.png">
+    <img src="v26.png">
+    <img src="v27.png">
+    <img src="v34.png">
+    <img src="v35.png">
+    <img src="va.png">
+    
+  </div>
+   </div>
+
+  <!-- Scripts -->
+  <script>
+    let slideIndex = 0;
+    const slides = document.getElementsByClassName("slide");
+
+    function showSlides() {
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].classList.remove("active-slide");
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) {slideIndex = 1}
+      slides[slideIndex - 1].classList.add("active-slide");
+      setTimeout(showSlides, 3000);
+    }
+    showSlides();
+
+function toggleMenu() {
+      document.getElementById('vijaySidebar').classList.toggle('open');
+    }
+  </script>
+<footer class="custom-footer">
+  <div class="footer-left">
+    <h3>Vijay</h3>
+    <p><svg viewBox="0 0 24 24"><path d="M2 4v16h20V4H2zm18 2v.01L12 13 4 6.01V6h16zM4 18V8l8 7 8-7v10H4z"/></svg>
+      vijayofficial@gmail.com</p>
+    <p><svg viewBox="0 0 24 24"><path d="M2 4v16h20V4H2zm18 2v.01L12 13 4 6.01V6h16zM4 18V8l8 7 8-7v10H4z"/></svg>
+      programbooking@gmail.com</p>
+  </div>
+  <div class="footer-right">
+    <h4>Connect With Us</h4>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/ActorVijay" title="Facebook">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2v-2.9h2v-2.2c0-2 1.2-3.1 3-3.1.9 0 1.8.1 1.8.1v2h-1c-1 0-1.3.6-1.3 1.3v1.9h2.5l-.4 2.9h-2v7A10 10 0 0 0 22 12z"/></svg></div>
+      </a>
+      <a href="https://x.com/actorvijay" title="Twitter">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.27 4.27 0 0 0 1.88-2.36c-.82.49-1.73.83-2.7 1a4.24 4.24 0 0 0-7.22 3.87 12.02 12.02 0 0 1-8.73-4.42 4.23 4.23 0 0 0 1.31 5.66 4.19 4.19 0 0 1-1.92-.53v.05a4.24 4.24 0 0 0 3.4 4.15c-.47.13-.97.2-1.49.2-.36 0-.72-.03-1.07-.1a4.25 4.25 0 0 0 3.96 2.95A8.5 8.5 0 0 1 2 18.57 11.95 11.95 0 0 0 8.29 20.5c7.55 0 11.68-6.26 11.68-11.68 0-.18 0-.35-.01-.53A8.18 8.18 0 0 0 22.46 6z"/></svg></div>
+      </a>
+      <a href="https://youtube.com/@thalapathyvijaychannel?si=M3Dis0Ip5VihmfTF" title="YouTube">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M10 15l5.2-3L10 9v6zm12-3c0-2.2-.2-3.3-.4-3.9a2.8 2.8 0 0 0-1.6-1.6c-.6-.2-1.7-.4-3.9-.4H8c-2.2 0-3.3.2-3.9.4a2.8 2.8 0 0 0-1.6 1.6c-.2.6-.4 1.7-.4 3.9s.2 3.3.4 3.9c.3.7.9 1.3 1.6 1.6.6.2 1.7.4 3.9.4h8c2.2 0 3.3-.2 3.9-.4a2.8 2.8 0 0 0 1.6-1.6c.2-.6.4-1.7.4-3.9z"/></svg></div>
+      </a>
+      <a href="https://www.instagram.com/actorvijay?igsh=Nmp0MmlkMGoxYmpt" title="Instagram">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-.88a.88.88 0 1 1 0 1.76.88.88 0 0 1 0-1.76z"/></svg></div>
+      </a>
+      <a href="https://www.linkedin.com/in/joseph-vijay-chandrasekar-0578b4211" title="LinkedIn">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zm-7.6 8.9h-2V18h2v-6.1zm-1-1.7a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4zm8.1 1.7h-2c0-1.2-.5-1.7-1.3-1.7-.9 0-1.3.6-1.3 1.8V18h-2v-6.1h2V13c.4-.7 1-1.1 1.9-1.1 1.4 0 2.4.9 2.4 2.8V18z"/></svg></div>
+      </a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

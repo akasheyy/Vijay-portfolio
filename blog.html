@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vijay - Blog</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="njc.css" />
+  <style>
+    body {
+      background-color: #111;
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .blog-card {
+      background-color: #1e1e1e;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 30px;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+      height: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .blog-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10;
+      transition: 0.3s ease-in-out;
+      cursor: pointe;
+    }
+
+    /* Hover zoom effect */
+    .blog-card img:hover {
+      transform: scale(1.5);
+      z-index: 10;
+      position: relative;
+      border-radius: 0;
+    }
+
+    .blog-card h5 {
+      color: #f7d354;
+      font-size: 18px;
+      margin-top: 15px;
+    }
+
+    .blog-card small {
+      color: #aaa;
+    }
+
+  </style>
+</head>
+<body>
+  
+   <!-- Menu -->
+<div class="vijay-header">
+    <div class="vijay-name">Joseph Vijay Chandrasekhar</div>
+    <div class="vijay-buttons">
+      <a href="https://wa.me/+9186066320668" class="vijay-whatsapp-button" target="_blank">WhatsApp</a>
+      <a href="contact.html" class="vijay-whatsapp-button vijay-book-button">Book Now</a>
+      <button class="vijay-menu-button" onclick="toggleMenu()">☰</button>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <div class="vijay-sidebar" id="vijaySidebar">
+     <a href="Vj portfolio.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="gallery.html">GALLERY</a>
+    <a href="blog.html">BLOG</a>
+    <a href="contact.html">CONTACT</a>
+  </div>
+
+  <div class="container py-5">
+    <h1>Blog Highlights</h1>
+    <div class="row">
+      
+     <!-- Blog 1 -->
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="v17.jpg" alt="Blog 1" />
+          <h5>The Rise of a Superstar</h5>
+          <small>July 10, 2025</small>
+          <p>From child artist to global icon, Vijay’s journey through Tamil cinema has inspired millions.</p>
+        </div>
+      </div>
+
+      <!-- Blog 2 -->
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="vp.png" alt="Blog 2" />
+          <h5>Political Awakening</h5>
+          <small>July 2, 2025</small>
+          <p>Vijay's bold move into politics signals a new era of change and responsibility.</p>
+        </div>
+      </div>
+
+      <!-- Blog 3 -->
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="v24.png" alt="Blog 3" />
+          <h5>Work Ethic of a Legend</h5>
+          <small>June 20, 2025</small>
+          <p>Behind the scenes, Vijay is known for discipline, focus, and grace under pressure.</p>
+        </div>
+      </div>
+
+      <!-- Blog 4 -->
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="v271.png" alt="Blog 4" />
+          <h5>Philanthropy in Silence</h5>
+          <small>June 15, 2025</small>
+          <p>Without media glare, Vijay supports education, health, and disaster relief regularly.</p>
+        </div>
+      </div>
+
+      <!-- Blog 5 -->
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="v26.png" alt="Blog 5" />
+          <h5>Fan Power Unleashed</h5>
+          <small>June 1, 2025</small>
+          <p>From massive cutouts to social causes, Vijay’s fan base is strong and united.</p>
+        </div>
+      </div>
+
+      <!-- Blog 6 -->
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="v13.png" alt="Blog 6" />
+          <h5>Vijay’s Signature Style</h5>
+          <small>May 20, 2025</small>
+          <p>Simple yet striking, his fashion sense has influenced youth across generations.</p>
+        </div>
+      </div>
+
+      <!-- Blog 7 -->
+      <div class="col-md-4">
+        <div class="blog-card">8i
+          <img src="v201.jpg" alt="Blog 7" />
+          <h5>Voice of the People</h5>
+          <small>May 10, 2025</small>
+          <p>His speeches resonate with truth, and connect deeply with common people's hopes.</p>
+        </div>
+      </div>
+
+      <!-- Blog 8 -->
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="v2.jpg" alt="Blog 8" />
+          <h5>Action Like No Other</h5>
+          <small>April 25, 2025</small>
+          <p>Be it chase scenes or fight sequences, Vijay’s action timing is both sharp and thrilling.</p>
+        </div>
+      </div>
+
+      <!-- Blog 9 -->
+      <div class="col-md-4">
+        <div class="blog-card">
+          <img src="v4.jpg" alt="Blog 9" />
+          <h5>Dance That Dazzles</h5>
+          <small>April 15, 2025</small>
+          <p>From "Appadi Podu" to "Vaathi Coming", his dance moves stay iconic across eras.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+ <footer class="custom-footer">
+  <div class="footer-left">
+    <h3>Vijay</h3>
+    <p><svg viewBox="0 0 24 24"><path d="M2 4v16h20V4H2zm18 2v.01L12 13 4 6.01V6h16zM4 18V8l8 7 8-7v10H4z"/></svg>
+      vijayofficial@gmail.com</p>
+    <p><svg viewBox="0 0 24 24"><path d="M2 4v16h20V4H2zm18 2v.01L12 13 4 6.01V6h16zM4 18V8l8 7 8-7v10H4z"/></svg>
+      programbooking@gmail.com</p>
+  </div>
+  <div class="footer-right">
+    <h4>Connect With Us</h4>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/ActorVijay" title="Facebook">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2v-2.9h2v-2.2c0-2 1.2-3.1 3-3.1.9 0 1.8.1 1.8.1v2h-1c-1 0-1.3.6-1.3 1.3v1.9h2.5l-.4 2.9h-2v7A10 10 0 0 0 22 12z"/></svg></div>
+      </a>
+      <a href="https://x.com/actorvijay" title="Twitter">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.27 4.27 0 0 0 1.88-2.36c-.82.49-1.73.83-2.7 1a4.24 4.24 0 0 0-7.22 3.87 12.02 12.02 0 0 1-8.73-4.42 4.23 4.23 0 0 0 1.31 5.66 4.19 4.19 0 0 1-1.92-.53v.05a4.24 4.24 0 0 0 3.4 4.15c-.47.13-.97.2-1.49.2-.36 0-.72-.03-1.07-.1a4.25 4.25 0 0 0 3.96 2.95A8.5 8.5 0 0 1 2 18.57 11.95 11.95 0 0 0 8.29 20.5c7.55 0 11.68-6.26 11.68-11.68 0-.18 0-.35-.01-.53A8.18 8.18 0 0 0 22.46 6z"/></svg></div>
+      </a>
+      <a href="https://youtube.com/@thalapathyvijaychannel?si=M3Dis0Ip5VihmfTF" title="YouTube">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M10 15l5.2-3L10 9v6zm12-3c0-2.2-.2-3.3-.4-3.9a2.8 2.8 0 0 0-1.6-1.6c-.6-.2-1.7-.4-3.9-.4H8c-2.2 0-3.3.2-3.9.4a2.8 2.8 0 0 0-1.6 1.6c-.2.6-.4 1.7-.4 3.9s.2 3.3.4 3.9c.3.7.9 1.3 1.6 1.6.6.2 1.7.4 3.9.4h8c2.2 0 3.3-.2 3.9-.4a2.8 2.8 0 0 0 1.6-1.6c.2-.6.4-1.7.4-3.9z"/></svg></div>
+      </a>
+      <a href="https://www.instagram.com/actorvijay?igsh=Nmp0MmlkMGoxYmpt" title="Instagram">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-.88a.88.88 0 1 1 0 1.76.88.88 0 0 1 0-1.76z"/></svg></div>
+      </a>
+      <a href="https://www.linkedin.com/in/joseph-vijay-chandrasekar-0578b4211" title="LinkedIn">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zm-7.6 8.9h-2V18h2v-6.1zm-1-1.7a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4zm8.1 1.7h-2c0-1.2-.5-1.7-1.3-1.7-.9 0-1.3.6-1.3 1.8V18h-2v-6.1h2V13c.4-.7 1-1.1 1.9-1.1 1.4 0 2.4.9 2.4 2.8V18z"/></svg></div>
+      </a>
+    </div>
+  </div>
+</footer>
+  <script src="njs.js"></script>
+</body>
+</html>

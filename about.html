@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Vijay</title>
+  <link rel="stylesheet" href="njc.css" />
+    <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: sans-serif;
+      background: #000;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    .sticky-image-section {
+      width: 100%;
+    }
+
+    .image-text-pair {
+      display: flex;
+      min-height: 100vh;
+      padding: 60px 5%;
+      align-items: center;
+      justify-content: center;
+      gap: 50px;
+    }
+
+    .image-text-pair .text {
+      flex: 1;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    .image-text-pair h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    .image-text-pair .image {
+      flex: 1;
+      top: 0;
+    }
+
+    .image-text-pair img {
+      width: 100%;
+      max-height: 90vh;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .left .text {
+      order: 1;
+    }
+
+    .left .image {
+      order: 2;
+    }
+
+    .right .text {
+      order: 2;
+    }
+
+    .right .image {
+      order: 1;
+    }
+
+    @media (max-width: 768px) {
+      .image-text-pair {
+        flex-direction: column;
+      }
+
+      .image-text-pair .image {
+        position: static;
+      }
+
+      .image-text-pair img {
+        max-height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menu -->
+ <div class="vijay-header">
+    <div class="vijay-name">Joseph Vijay Chandrasekhar</div>
+    <div class="vijay-buttons">
+      <a href="https://wa.me/+9186066320668" class="vijay-whatsapp-button" target="_blank">WhatsApp</a>
+      <a href="contact.html" class="vijay-whatsapp-button vijay-book-button">Book Now</a>
+      <button class="vijay-menu-button" onclick="toggleMenu()">☰</button>
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <div class="vijay-sidebar" id="vijaySidebar">
+     <a href="Vj portfolio.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="gallery.html">GALLERY</a>
+    <a href="blog.html">BLOG</a>
+    <a href="contact.html">CONTACT</a>
+  </div>
+
+  <!-- About Section -->
+  <div class="sticky-image-section">
+
+    <!-- 1. Early Life -->
+    <div class="image-text-pair left">
+      <div class="text">
+        <h2>Early Life</h2>
+        <p>Joseph Vijay Chandrasekhar, popularly known as Vijay, was born on 22 June 1974 in Chennai, Tamil Nadu, India. He is the son of film director and producer S. A. Chandrasekhar and playback singer Shoba Chandrasekhar. Vijay was exposed to the world of cinema from a very young age, growing up in a family deeply involved in the film industry. He studied at Balalok Matriculation Higher Secondary School in Virugambakkam and later pursued a degree in Visual Communications at Loyola College, Chennai. However, he dropped out to pursue a full-time career in acting, following in his father's footsteps. His childhood was marked by both privilege and hardship, especially after the death of his sister, which deeply affected him and shaped his personal outlook.</p>
+      </div>
+      <div class="image">
+        <img src="v201.jpg" alt="Early Life" />
+      </div>
+    </div>
+
+    <!-- 2. Family Background -->
+    <div class="image-text-pair right">
+      <div class="text">
+        <h2>Family Background</h2>
+        <p>Coming from a film-oriented family, Vijay's upbringing was immersed in creative influences. His father, S. A. Chandrasekhar, was a prolific filmmaker who often directed socially themed movies, while his mother, Shoba, was a respected playback singer. This artistic environment played a pivotal role in developing Vijay's skills, discipline, and love for the performing arts. His family always supported his career choices, and this strong foundation helped him stay grounded throughout his stardom.</p>
+      </div>
+      <div class="image">
+        <img src="vfamp.png" alt="Family Background" />
+      </div>
+    </div>
+
+    <!-- 3. Film Career -->
+    <div class="image-text-pair left">
+      <div class="text">
+        <h2>Film Career</h2>
+        <p>Vijay began his career as a child artist in the early 1980s, appearing in several of his father’s films, including "Vetri" (1984). He made his debut as a lead actor with the film "Naalaiya Theerpu" in 1992. Though his initial films had a modest performance at the box office, Vijay gained popularity with hits like "Poove Unakkaga", "Kadhalukku Mariyadhai", and "Thulladha Manamum Thullum". His commercial success soared in the 2000s with blockbuster films such as "Ghilli", "Pokkiri", "Thuppakki", "Mersal", "Sarkar", "Master", and "Beast". He is known for his charismatic screen presence, action sequences, dancing skills, and mass appeal. Vijay has worked with top directors and composers, earning a massive fan base across South India and among the Tamil diaspora worldwide.</p>
+      </div>
+      <div class="image">
+        <img src="v17b.jpg" alt="Film Career" />
+      </div>
+    </div>
+
+    <!-- 4. Political Journey -->
+    <div class="image-text-pair right">
+      <div class="text">
+        <h2>Political Journey</h2>
+        <p>Though not officially affiliated with any political party for most of his career, Vijay has shown increasing political awareness through his films and public speeches. He has often addressed issues such as corruption, education, and social justice in his movies, sparking political debates in Tamil Nadu. In 2024, Vijay announced the launch of his own political party, Tamilaga Vettri Kazhagam (TVK), with a vision to bring change through youth participation, transparency, and development. His political movement gained significant traction among fans and the public, indicating his transition from a film superstar to a potential political leader in Tamil Nadu’s future.</p>
+      </div>
+      <div class="image">
+        <img src="vp1.png" alt="Political Journey" />
+      </div>
+    </div>
+
+    <!-- 5. Music and Singing -->
+    <div class="image-text-pair left">
+      <div class="text">
+        <h2>Music </h2>
+        <p>Besides acting, Vijay has occasionally lent his voice as a playback singer in his movies. Songs like "Google Google" from *Thuppakki* and "Selfie Pulla" from *Kaththi* were massive hits. His playful yet engaging singing style resonated with the youth. Vijay’s musical contributions, though not frequent, add another layer to his multi-faceted career and connect him more personally with his fans.</p>
+      </div>
+      <div class="image">
+        <img src="vs2.png" alt="Music and Singing" />
+      </div>
+    </div>
+
+    <!-- 6. Personal Life -->
+    <div class="image-text-pair right">
+      <div class="text">
+        <h2>Personal Life</h2>
+        <p>Vijay is married to Sangeetha Sornalingam, a Sri Lankan Tamil, and they have two children. Despite his massive stardom, Vijay maintains a relatively low-key personal life, preferring to keep his family out of the limelight. He is known for his philanthropic efforts, including educational scholarships, medical aid, and disaster relief through his fan clubs and foundations.</p>
+      </div>
+      <div class="image">
+        <img src="vfm.png" alt="Personal Life" />
+      </div>
+    </div>
+
+    <!-- 7. Media Presence -->
+    <div class="image-text-pair left">
+      <div class="text">
+        <h2>Media Presence</h2>
+        <p>Vijay is one of the most followed South Indian actors, both on and off social media. His films consistently trend on Twitter and YouTube. Even without being very active online, his presence is amplified by fan clubs and fan-made content. He has consistently topped popularity polls in Tamil Nadu and remains a prominent figure in Indian cinema and politics.</p>
+      </div>
+      <div class="image">
+        <img src="v3.jpg" alt="Media Presence" />
+      </div>
+    </div>
+
+  </div>
+<footer class="custom-footer">
+  <div class="footer-left">
+    <h3>Vijay</h3>
+    <p><svg viewBox="0 0 24 24"><path d="M2 4v16h20V4H2zm18 2v.01L12 13 4 6.01V6h16zM4 18V8l8 7 8-7v10H4z"/></svg>
+      vijayofficial@gmail.com</p>
+    <p><svg viewBox="0 0 24 24"><path d="M2 4v16h20V4H2zm18 2v.01L12 13 4 6.01V6h16zM4 18V8l8 7 8-7v10H4z"/></svg>
+      programbooking@gmail.com</p>
+  </div>
+  <div class="footer-right">
+    <h4>Connect With Us</h4>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/ActorVijay" title="Facebook">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2v-2.9h2v-2.2c0-2 1.2-3.1 3-3.1.9 0 1.8.1 1.8.1v2h-1c-1 0-1.3.6-1.3 1.3v1.9h2.5l-.4 2.9h-2v7A10 10 0 0 0 22 12z"/></svg></div>
+      </a>
+      <a href="https://x.com/actorvijay" title="Twitter">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M22.46 6c-.77.35-1.6.58-2.46.69a4.27 4.27 0 0 0 1.88-2.36c-.82.49-1.73.83-2.7 1a4.24 4.24 0 0 0-7.22 3.87 12.02 12.02 0 0 1-8.73-4.42 4.23 4.23 0 0 0 1.31 5.66 4.19 4.19 0 0 1-1.92-.53v.05a4.24 4.24 0 0 0 3.4 4.15c-.47.13-.97.2-1.49.2-.36 0-.72-.03-1.07-.1a4.25 4.25 0 0 0 3.96 2.95A8.5 8.5 0 0 1 2 18.57 11.95 11.95 0 0 0 8.29 20.5c7.55 0 11.68-6.26 11.68-11.68 0-.18 0-.35-.01-.53A8.18 8.18 0 0 0 22.46 6z"/></svg></div>
+      </a>
+      <a href="https://youtube.com/@thalapathyvijaychannel?si=M3Dis0Ip5VihmfTF" title="YouTube">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M10 15l5.2-3L10 9v6zm12-3c0-2.2-.2-3.3-.4-3.9a2.8 2.8 0 0 0-1.6-1.6c-.6-.2-1.7-.4-3.9-.4H8c-2.2 0-3.3.2-3.9.4a2.8 2.8 0 0 0-1.6 1.6c-.2.6-.4 1.7-.4 3.9s.2 3.3.4 3.9c.3.7.9 1.3 1.6 1.6.6.2 1.7.4 3.9.4h8c2.2 0 3.3-.2 3.9-.4a2.8 2.8 0 0 0 1.6-1.6c.2-.6.4-1.7.4-3.9z"/></svg></div>
+      </a>
+      <a href="https://www.instagram.com/actorvijay?igsh=Nmp0MmlkMGoxYmpt" title="Instagram">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5A4.25 4.25 0 0 0 20.5 16.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-.88a.88.88 0 1 1 0 1.76.88.88 0 0 1 0-1.76z"/></svg></div>
+      </a>
+      <a href="https://www.linkedin.com/in/joseph-vijay-chandrasekar-0578b4211" title="LinkedIn">
+        <div class="circle"><svg viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14zm-7.6 8.9h-2V18h2v-6.1zm-1-1.7a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4zm8.1 1.7h-2c0-1.2-.5-1.7-1.3-1.7-.9 0-1.3.6-1.3 1.8V18h-2v-6.1h2V13c.4-.7 1-1.1 1.9-1.1 1.4 0 2.4.9 2.4 2.8V18z"/></svg></div>
+      </a>
+    </div>
+  </div>
+</footer>
+  <script src="njs.js"></script>
+</body>
+</html>
